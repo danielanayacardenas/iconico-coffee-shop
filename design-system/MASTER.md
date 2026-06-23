@@ -10,9 +10,9 @@
 
 - **Name:** Icónico
 - **Positioning:** Specialty Coffee, Made Simple
-- **Personality:** Cercano, Honesto, Minimalista, Premium accesible, Natural, Confiable
+- **Personality:** Approachable, Honest, Minimalist, Accessible Premium, Natural, Trustworthy
 - **Visual Keywords:** Quiet Premium, Scandinavian, Japanese Minimalism, Natural Materials, Editorial Design, Warm Neutral Palette, Thoughtful Simplicity
-- **Design Principles:** Mucho espacio en blanco, jerarquía clara, menos es más, diseño editorial sobre comercial
+- **Design Principles:** Generous whitespace, clear hierarchy, less is more, editorial over commercial
 
 ---
 
@@ -20,17 +20,17 @@
 
 | Role | Hex | CSS Variable | Usage | Distribution |
 |------|-----|-------------|-------|-------------|
-| Primary Background | `#F3EEE6` | `--color-cream` | Fondos principales, web, etiquetas | 80% |
-| Secondary Background | `#E4D8C8` | `--color-sand` | Fondos secundarios, bordes suaves, apoyo | — |
-| Primary Text | `#1F1F1D` | `--color-charcoal` | Logotipo, textos, máxima jerarquía | — |
-| Premium Accent | `#1F2B38` | `--color-navy` | Acentos premium, divisores, elementos destacados | 10% |
-| Sensory Icons | `#4A3525` | `--color-coffee` | Iconografía, detalles sensoriales, café | 5% |
-| Natural Details | `#6B5E4A` | `--color-sage` | Detalles secundarios, acentos naturales, sostenibilidad | 5% |
+| Primary Background | `#F3EEE6` | `--color-cream` | Main backgrounds, web, labels | 80% |
+| Secondary Background | `#E4D8C8` | `--color-sand` | Secondary backgrounds, soft borders, support | — |
+| Primary Text | `#1F1F1D` | `--color-charcoal` | Logotype, body text, max hierarchy | — |
+| Premium Accent | `#1F2B38` | `--color-navy` | Premium accents, dividers, featured elements | 10% |
+| Sensory Icons | `#4A3525` | `--color-coffee` | Iconography, sensory details, coffee | 5% |
+| Natural Details | `#6B5E4A` | `--color-sage` | Secondary details, natural accents, sustainability | 5% |
 
 ## Typography
 
-- **Heading Font:** Playfair Display (serif, editorial, elegante)
-- **Body Font:** Inter (sans, limpio, funcional)
+- **Heading Font:** Playfair Display (serif, editorial, elegant)
+- **Body Font:** Inter (sans, clean, functional)
 - **Mood:** Elegant, luxurious, editorial, timeless, premium yet approachable
 - **CSS Import:** `@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');`
 
@@ -69,6 +69,7 @@
 - ❌ Generic design, no atmosphere
 - ❌ Bright neon colors
 - ❌ Harsh animations
+- ❌ Non-English text (UI copy in English only)
 
 ---
 
@@ -84,3 +85,4 @@
 - [ ] Responsive: 375px, 768px, 1024px, 1440px
 - [ ] No horizontal scroll on mobile
 - [ ] Intersection Observer-based animations only
+- [ ] All UI copy in English
